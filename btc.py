@@ -38,8 +38,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
-
-### Notes:
-- The code is already in Python and does not require any changes for conversion.
-- The behavior and structure are idiomatic for Python.
