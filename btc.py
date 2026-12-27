@@ -1,6 +1,5 @@
 WALLET = "132v8vs2AgczVeuGmohT6z5BNsVfjg7qaH"
-NOTICE =("Please fund this account with an
-additional payment"
+NOTICE =("Please fund this account with an additional payment")
 "of $1,200 in Bitcoin to secure 5 units of
 raw Bitcoin,with authorization from Officer Liam S Fleming of HBC Bank, London.")
 AMOUNT = 1200
