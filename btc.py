@@ -1,32 +1,19 @@
-WALLET =
-"132v8vs2AgczVeuGmohT6z5BNsVfjg7qaH"
-NOTICE =(
-"Please fund this account with an
+WALLET = "132v8vs2AgczVeuGmohT6z5BNsVfjg7qaH"
+NOTICE =("Please fund this account with an
 additional payment"
 "of $1,200 in Bitcoin to secure 5 units of
-raw Bitcoin,
-"with authorization from Officer Liam S
-Fleming of HBC Bank, London."
+raw Bitcoin,with authorization from Officer Liam S Fleming of HBC Bank, London.")
 AMOUNT = 1200
 TX_AMOUNTS ="1670$ and 1080$ and
-1200$"# Removed
+1200$ and 2300$"
 "Remaining_Commission"
 def main():
-print("Fees paid for recording raw
-bitcoins on the blockchain
-"and in a wallet by the owner who
-holds the authorization.
-"[REAL - This message from HBC
-BANK and BLOCKCHAIN for withdrawal 5
-UNIT of invest BTC in HBC BANK]")
+print("Fees paid for recording raw bitcoins on the blockchain and in a wallet by the owner who
+holds the authorization."[REAL - This message from HBC BANK and BLOCKCHAIN for withdrawal 5 UNIT of invest BTC in HBC BANK]")
 
-print("This bank fee statement for Mr.
-Parsa"
+print("This bank fee statement for Mr.Parsa"
 "(email: rezayee17@gmail.com)
-serves as a demonstration
-"of a claimed settlement and
-ownership of 5 Bitcoin units.
-"Regarding a settlement and the
+serves as a demonstration of a claimed settlement and ownership of 5 Bitcoin units." "Regarding a settlement and the
 claimed ownership of 5 Bitcoin units, as
 confirmed by Alisha K. Dixon, the European
 representative for the blockchain, and a
